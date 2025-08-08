@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3803d39be0ee4b47aa14d315d1b2e59, type: 3}
+  m_Name: StaticData
+  m_EditorClassIdentifier: 
+  <PlayerData>k__BackingField: {fileID: 11400000, guid: 0f4b7bdeefd4e904cbc12926e7c46491, type: 2}
+  <WeaponData>k__BackingField: {fileID: 11400000, guid: 95f59840a4d299249905b64f7bcfd9d7, type: 2}
+  <BulletPoolData>k__BackingField: {fileID: 11400000, guid: b0bd8925f08a06549932b6ef2b2e92c2, type: 2}
+  <BulletData>k__BackingField: {fileID: 11400000, guid: 8fd77c4e5070b704b81c2a3abb8f9f09, type: 2}
+  <ZombiePoolData>k__BackingField: {fileID: 11400000, guid: 1328dbf597908f14583f9a7540f73c50, type: 2}
+  <ZombieData>k__BackingField: {fileID: 11400000, guid: 4dfaaa33591f7c54785d7b06d1328103, type: 2}
+  <ZombieSpawnerData>k__BackingField: {fileID: 11400000, guid: 6d5f7bb05b1c93946b627a59a1da0ab6, type: 2}
+  <AmmoDropPoolData>k__BackingField: {fileID: 11400000, guid: 7d6dacc28eb61ed4d8b8149a9c97c420, type: 2}
+  <AmmoDropData>k__BackingField: {fileID: 11400000, guid: 3d4db2b64b1f27548919da5670e23017, type: 2}
+  <UIPrefab>k__BackingField: {fileID: 738014342465475597, guid: 88b9035920b845b479cb90b5cd8fb8d7, type: 3}
+  <UIData>k__BackingField: {fileID: 11400000, guid: 5b06c51fc4970cd4ca96cf149b145e71, type: 2}

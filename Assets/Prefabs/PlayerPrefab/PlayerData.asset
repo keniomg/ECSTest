@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23fe9872fce50204caa20819eabd3d7b, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: 
+  <ZombieCollisionAudio>k__BackingField: {fileID: 8300000, guid: 9aa9ffdca0176554e901629a91e924b6, type: 3}
+  <MaximumAmmoAmount>k__BackingField: 100
+  <PlayerPrefab>k__BackingField: {fileID: 8867814898659533183, guid: 1880f4725d5b24b4b925b18cbf4368d7, type: 3}
+  <PlayerSpeed>k__BackingField: 7
+  <ShootKey>k__BackingField: 323

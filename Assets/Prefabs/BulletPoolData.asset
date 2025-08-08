@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd8fbde7a86434944ba4a90d16c676f0, type: 3}
+  m_Name: BulletPoolData
+  m_EditorClassIdentifier: 
+  <BulletPrefab>k__BackingField: {fileID: 738014342465475597, guid: 88b9035920b845b479cb90b5cd8fb8d7, type: 3}
+  <BulletLifetime>k__BackingField: 3
+  <BulletPoolSize>k__BackingField: 20

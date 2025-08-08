@@ -1,0 +1,1 @@
+﻿public struct ZombieTypeComponent { public int TypeIndex; }
